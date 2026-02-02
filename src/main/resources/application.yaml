@@ -1,0 +1,7 @@
+spring:
+  application:
+    name: spring-ai-2
+
+  ai:
+    openai:
+      api-key: ${API_KEY}
